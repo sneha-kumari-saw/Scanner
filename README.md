@@ -1,2 +1,2 @@
-# Scanner
-This is a QR Code Scanner app that uses the device camera to scan QR codes and display the result instantly. This project helped me learn camera integration and working with external libraries in Android.
+# Skillcraft_Scanner
+An Android QR and Barcode Scanner application developed using Java and XML. The app allows users to quickly scan and decode QR codes and barcodes using the device camera, providing fast and accurate results.
